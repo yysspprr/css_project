@@ -1,0 +1,32 @@
+@use '../1-base/palette' as p;
+@use '../0-abstracts/settings' as s;
+
+body {
+
+    .app-container,
+    .workspace,
+    .workspace-split {
+        background-color: red;
+    }
+
+    .workspace {
+        padding: 10px;
+    }
+
+    .workspace-tab-header-container {
+        margin: 6px 6px 0 6px;
+        border-radius: 10px 10px 0 0;
+    }
+
+    .workspace-tab-container {
+        margin: 0 6px 0 6px;
+        border-radius: 0;
+    }
+
+    // Vault profile
+    .workspace-split.mod-primary-split .workspace-sidedock-vault-profile {
+        margin: 0 6px 6px 6px;
+        width: calc(100% - 12px);
+    }
+
+}

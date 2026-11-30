@@ -3,10 +3,9 @@
 //     --status-bar-radius: var(--radius-m) 0 0 0;
 // }
 
-
 .status-bar {
     width: auto;
-    font-family: var(--font-monospace-theme);
+    font-family: var(--font-monospace);
 
     --status-bar-border-width: 2px 0 0 0;
     --status-bar-radius: 0;

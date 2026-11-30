@@ -67,17 +67,31 @@ body {
 
 .status-bar {
   width: auto;
-  font-family: var(--font-monospace-theme);
+  font-family: var(--font-monospace);
   --status-bar-border-width: 2px 0 0 0;
   --status-bar-radius: 0;
   --status-bar-position: relative;
 }
 
-body {
-  --ribbon-background: var(--gryphon-frame);
-  --titlebar-background: var(--gryphon-frame);
-  --titlebar-background-focused: var(--gryphon-frame);
-  padding-right: var(--ribbon-width);
+body .app-container,
+body .workspace,
+body .workspace-split {
+  background-color: red;
+}
+body .workspace {
+  padding: 10px;
+}
+body .workspace-tab-header-container {
+  margin: 6px 6px 0 6px;
+  border-radius: 10px 10px 0 0;
+}
+body .workspace-tab-container {
+  margin: 0 6px 0 6px;
+  border-radius: 0;
+}
+body .workspace-split.mod-primary-split .workspace-sidedock-vault-profile {
+  margin: 0 6px 6px 6px;
+  width: calc(100% - 12px);
 }
 
 body {
