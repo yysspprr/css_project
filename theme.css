@@ -68,6 +68,8 @@ body {
 .status-bar {
   width: auto;
   font-family: var(--font-monospace);
+  background-color: var(--color-base-05);
+  margin: 6px 0 0 0;
   --status-bar-border-width: 2px 0 0 0;
   --status-bar-radius: 0;
   --status-bar-position: relative;
@@ -76,22 +78,56 @@ body {
 body .app-container,
 body .workspace,
 body .workspace-split {
-  background-color: red;
-}
-body .workspace {
-  padding: 10px;
+  background-color: var(--color-base-40);
 }
 body .workspace-tab-header-container {
-  margin: 6px 6px 0 6px;
   border-radius: 10px 10px 0 0;
 }
 body .workspace-tab-container {
-  margin: 0 6px 0 6px;
+  margin: 0 0 0 0;
   border-radius: 0;
 }
+body .workspace-split.mod-vertical.mod-root {
+  margin: 6px 0 0 0;
+  border-radius: 10px 10px 10px 10px;
+  box-shadow: 0 -1px cyan, 0 1px cyan, -1px 0 cyan, 1px 0 cyan;
+}
+body .workspace .mod-horizontal.mod-sidedock.mod-left-split {
+  margin: 6px 6px 6px 0;
+}
 body .workspace-split.mod-primary-split .workspace-sidedock-vault-profile {
-  margin: 0 6px 6px 6px;
-  width: calc(100% - 12px);
+  margin: 0 0 6px 0;
+  border-radius: 0 0 10px 10px;
+}
+body .workspace .workspace-split {
+  margin: 6px;
+  --divider-width: 0px;
+}
+body .workspace .workspace-ribbon:before {
+  margin: 6px 0 0 0;
+  background-color: transparent;
+  border: none;
+}
+body .workspace-ribbon.side-dock-ribbon {
+  padding: 14px 0 0 0;
+  background-color: transparent;
+  border: none;
+}
+body .workspace-ribbon.side-dock-ribbon.is-collapsed {
+  background-color: transparent;
+}
+body .workspace-ribbon .sidebar-toggle-button {
+  padding: 14px 0 0 0;
+  background-color: transparent;
+}
+body .workspace .workspace-tabs.mod-top.mod-top-right-space {
+  margin: 0 0 6px 0;
+  border-radius: 10px 10px 10px 10px;
+  box-shadow: 0 -1px cyan, 0 1px cyan, -1px 0 cyan, 1px 0 cyan;
+}
+body .titlebar-button-container.mod-right {
+  margin: 6px 6px 0 0;
+  border-radius: 0 10px 0 0;
 }
 
 body {
@@ -127,4 +163,8 @@ a.tag, .cm-hashtag {
 .theme-dark {
   --text-highlight-bg:
       color-mix(in oklch, hsl(calc(var(--accent-h) + 180), var(--accent-s), var(--accent-l)) var(--highlight-opacity), transparent);
+}
+
+input[type=color] {
+  height: var(--swatch-height)4px;
 }

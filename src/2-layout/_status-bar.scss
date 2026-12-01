@@ -6,6 +6,8 @@
 .status-bar {
     width: auto;
     font-family: var(--font-monospace);
+    background-color: var(--color-base-05);
+    margin: 6px 0 0 0;
 
     --status-bar-border-width: 2px 0 0 0;
     --status-bar-radius: 0;

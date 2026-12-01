@@ -1,14 +1,20 @@
+// Base
 @use '1-base/palette';
 @use '1-base/semantic-colors';
 @use '1-base/typography';
 
+// Layout
 @use '2-layout/file-explorer';
 @use '2-layout/status-bar';
 @use '2-layout/workspace';
 
+// Editor
 @use '3-editor/checkboxes';
 @use '3-editor/headings';
 @use '3-editor/links';
 @use '3-editor/tags';
 @use '3-editor/text-formatting';
 @use '3-editor/codeblock';
+
+// Components
+@use '4-components/settings-window';

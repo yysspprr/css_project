@@ -1,0 +1,4 @@
+// Color swatch
+input[type=color] {
+    height: var(--swatch-height) + 4px;
+}

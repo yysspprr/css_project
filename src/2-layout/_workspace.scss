@@ -1,4 +1,4 @@
-@use '../1-base/palette' as p;
+// @use '../1-base/palette' as p;
 @use '../0-abstracts/settings' as s;
 
 body {
@@ -6,27 +6,85 @@ body {
     .app-container,
     .workspace,
     .workspace-split {
-        background-color: red;
+        background-color: var(--color-base-40);
     }
 
-    .workspace {
-        padding: 10px;
-    }
+    // .workspace {
+    //     padding: 10px;
+    // }
 
     .workspace-tab-header-container {
-        margin: 6px 6px 0 6px;
+        // margin: 6px 6px 0 6px;
         border-radius: 10px 10px 0 0;
     }
 
     .workspace-tab-container {
-        margin: 0 6px 0 6px;
+        margin: 0 0 0 0;
         border-radius: 0;
+    }
+
+    .workspace-split.mod-vertical.mod-root {
+        margin: 6px 0 0 0;
+        border-radius: 10px 10px 10px 10px;
+        box-shadow: 
+            0 -1px cyan,
+            0 1px cyan,
+            -1px 0 cyan,
+            1px 0 cyan;
+    }
+    
+    .workspace  .mod-horizontal.mod-sidedock.mod-left-split {
+        margin: 6px 6px 6px 0;
     }
 
     // Vault profile
     .workspace-split.mod-primary-split .workspace-sidedock-vault-profile {
-        margin: 0 6px 6px 6px;
-        width: calc(100% - 12px);
+        margin: 0 0 6px 0;
+        border-radius: 0 0 10px 10px;
+    }
+
+    
+    .workspace .workspace-split {
+        // border: 2px solid cyan;
+        margin: 6px;
+        --divider-width: 0px;
+    }
+
+    // Left ribbon
+    .workspace .workspace-ribbon:before {
+        margin: 6px 0 0 0;
+        background-color: transparent;
+        border: none;
+    }
+
+    .workspace-ribbon.side-dock-ribbon {
+        padding: 14px 0 0 0;
+        background-color: transparent;
+        border: none;
+    }
+
+    .workspace-ribbon.side-dock-ribbon.is-collapsed {
+        background-color: transparent;
+    }
+
+    .workspace-ribbon .sidebar-toggle-button {
+        padding: 14px 0 0 0;
+        background-color: transparent;
+    }
+
+    .workspace .workspace-tabs.mod-top.mod-top-right-space {
+        margin: 0 0 6px 0;
+        border-radius: 10px 10px 10px 10px;
+        box-shadow: 
+            0 -1px cyan,
+            0 1px cyan,
+            -1px 0 cyan,
+            1px 0 cyan;
+    }
+
+    .titlebar-button-container.mod-right {
+        margin: 6px 6px 0 0;
+        border-radius: 0 10px 0 0;
     }
 
 }
